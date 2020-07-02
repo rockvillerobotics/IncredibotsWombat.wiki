@@ -6,4 +6,5 @@ Reasons:
 - One can safely use camera w/o risk of bricking controller.
 - Python3 natively installed.
 - Battery holder.
+- Is heavier so harder to mess it up with attack bot.
 - Not deprecated; will receive continued support from KIPR.
