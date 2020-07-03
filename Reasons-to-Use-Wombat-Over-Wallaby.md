@@ -3,6 +3,7 @@ Reasons:
 - WiFi is faster to load and use.
 - Allows for cleaner implementation of outside software b/c of raspberry pi base.
   - Has much more workable terminal.
+- Super easy to connect Wombat -> Computer and Wombat -> WiFi given ethernet cable and 4 USB slots.
 - One can safely use camera w/o risk of bricking controller.
 - Python3 natively installed.
 - Battery holder.
